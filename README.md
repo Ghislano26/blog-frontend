@@ -17,7 +17,9 @@ L'application offre donc une interface très simple et intuitive pour :
 
 1- Cloner le projet :
 ``` bash
-git clone 'lien du depot'
+git clone git@github.com:Ghislano26/blog-frontend.git  (si connecté en SSH)
+git clone https://github.com/Ghislano26/blog-frontend.git  (si connecté en HTPPS)
+
 cd blog-frontend
 ```
 
